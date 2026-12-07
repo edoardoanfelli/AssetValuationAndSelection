@@ -1,13 +1,11 @@
 # Asset Valuation and Selection
 
-Coursework and group projects for the Asset Valuation and Selection course (UC3M). Each folder below is a self-contained practice: MATLAB Live Script (.mlx) code, source data, and the final presentation/answers submitted for grading.
+Each folder below is a self-contained practice: MATLAB Live Script (.mlx) code, source data, and the final presentation/answers submitted for grading.
 
 ## Projects
 
 | # | Project | Description |
 |---|---------|-------------|
-| 00 | [Intro Example](./Practice00_Intro_Example) | Worked example of a long-short commodity investment strategy in MATLAB, based on Miffre (2016), used as a template before the first graded practice. |
-| 0 | [MATLAB Introduction](./Practice0_MATLAB_Intro) | Warm-up exercises covering MATLAB fundamentals: computing excess returns and synchronizing/cleaning time series with missing data (BTC and CPI datasets). |
 | 1 | [BTC, Inflation & Stock Returns](./Practice1_BTC_Inflation_StockReturns) | Regression analysis of the relationship between Bitcoin, inflation, and equity/index returns (SP500, Nasdaq, IBEX35, Nikkei 225, gold, and others). |
 | 2 | [Risk Factors & CAPM](./Practice2_RiskFactors_CAPM) | Single-factor regression model (CEI risk factor) applied to stock returns: significance testing, residual diagnostics, and CAPM-based expected return estimation. |
 | 3 | [Portfolio Performance Evaluation](./Practice3_Portfolio_Performance_Evaluation) | Evaluation of portfolio performance metrics, referencing Frazzini et al. (2018) "Buffett's Alpha," using Berkshire Hathaway, FTSE World, and Nasdaq 100 data. |
